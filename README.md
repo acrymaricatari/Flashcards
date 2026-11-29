@@ -4,7 +4,7 @@ A Java program for flashcard-based studying, with various modes to help with stu
 
 ## Demo
 
-LINK
+[Watch Demo](https://youtu.be/UUihvpevLmk)
 
 ## The Problem
 
@@ -12,7 +12,7 @@ Popular flashcard-based study apps like Quizlet and Knowt require an internet co
 
 ## How It Works
 
-
+Flashcard Guru operates through the terminal, with each input being run through various try-catch blocks in order to go through different menus. These menus include features like editing flashcards, which modifies flashcards through two classes, Database and Flashcard, allowing you to view, add, remove, and change flashcards without errors. Additionally, another menu is the game menu, which allows you to go to the Flashcard, Write, or Chain mode, each having its own configuration settings to construct the games, having to use HashSet, ArrayLists, and Collections in order to make it possible for the user. Even mercy requests are implemented, where incorrect answers can be turned into correct ones, given a user error.
 
 ![System diagram](System_Diagram.png)
 
@@ -24,8 +24,7 @@ Popular flashcard-based study apps like Quizlet and Knowt require an internet co
 
 ## Setup
 
-Step-by-step: how does someone who just cloned your repo get it
-running?
+To get the program, clone the repository into your system.
 
 ```bash
 git clone https://github.com/acrymaricatari/Flashcards
@@ -40,8 +39,6 @@ cd Flashcards
 cd src
 java FlashcardGuru.java
 ```
-
-
 
 ## Roadmap
 - [X] Construct flashcard objects with starred boolean
