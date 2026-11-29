@@ -8,11 +8,6 @@ public class FlashcardGuru {
 
         Database data = new Database();
 
-        //Tests
-        data.flashcards.add(new Flashcard("Hello!", "World!"));
-        data.flashcards.add(new Flashcard("Goodbye!", "Sayonara!"));
-        data.flashcards.add(new Flashcard("What was it?", "Your wish!"));
-
         boolean inProgram = true;
 
         boolean inMenu = true;
